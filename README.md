@@ -1,53 +1,45 @@
 <h1 align="center">Hi 👋, I'm Farheen Fathima</h1>
-<h3 align="center">AI/ML Engineer · LLM Applications · RAG Pipelines · MLOps</h3>
+<h3 align="center">AI/ML Engineer · LLM Apps, RAG & Agents</h3>
 
 <p align="center">
-  <em>Building production-grade ML systems — from multi-agent LLM frameworks to scalable search pipelines.</em><br/>
-  <em>Currently deepening expertise in <b>Cloud</b> and <b>Kubernetes orchestration</b>.</em>
+  I build LLM applications, agent workflows and the backends and pipelines around them.
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/farheenfathimaa" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://huggingface.co/farheenfathimaa" target="_blank">
-    <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="HuggingFace"/>
-  </a>
-  <a href="mailto:farheennfathima@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://x.com/farheenfathima_" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-  </a>
+  <a href="https://farheenfathimaa.github.io"><img src="https://img.shields.io/badge/Portfolio-3A1B39?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/farheenfathimaa"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:farheennfathima@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <a href="https://huggingface.co/farheenfathimaa"><img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="HuggingFace"/></a>
+  <a href="https://x.com/farheenfathima_"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-> 📁 **One pick from each category — [view all projects →](https://github.com/farheenfathimaa/project-portfolio)**
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [ProcureFlow](https://github.com/farheenfathimaa/procureflow-langgraph-agents) | Multi-agent procurement assistant with cited hybrid RAG and human approval | LangGraph · FastAPI · pgvector |
+| [LiteLLM Guardrail Router](https://github.com/farheenfathimaa/litellm-guardrail-router) | LLM gateway with provider fallback, guardrails and cost logging | LiteLLM · AWS Bedrock · Groq |
+| [LiDAR Powerline Clearance](https://github.com/farheenfathimaa/lidar-powerline-clearance) | Screens LiDAR point clouds for vegetation near power lines | GeoPandas · SciPy · Folium |
+| [Voice Agent](https://github.com/farheenfathimaa/voice-agent-twilio) | Voice support agent for Twilio calls with RAG and human hand-off | FastAPI · Twilio · FAISS |
+| [ADK CX Support Orchestrator](https://github.com/farheenfathimaa/adk-cx-support-orchestrator) | Multi-agent support triage with a draft-and-critic loop | Google ADK · Gemini · MCP |
+| [GCP MLOps Pipeline](https://github.com/farheenfathimaa/GCP_ML_Pipeline) | BigQuery to Vertex AI training with a deploy switch and gated CI | Vertex AI · Kubeflow · GitHub Actions |
 
-| Category | Project | What it does | Stack |
-| --- | --- | --- | --- |
-| 🤖 LLM & RAG | [urban-threadz-rag-chatbot](https://github.com/farheenfathimaa/urban-threadz-rag-chatbot) | Production dual-access RAG chatbot (RBAC) with FAISS + LLM routing (Groq / Gemini fallback); containerized with Docker Compose | LangChain · FAISS · Groq · Docker |
-| 🔍 Search & Data Eng | [log_analytics_project](https://github.com/farheenfathimaa/log_analytics_project) | 3-node ELK stack on Kubernetes; 100K+ daily logs, 92% anomaly detection, zero-downtime CI/CD | Kubernetes · ELK · GitHub Actions |
-| 🧠 Deep Learning | [tesla-stock-price-prediction](https://github.com/farheenfathimaa/tesla-stock-price-prediction) | TSLA stock forecasting with RNN/LSTM + technical indicators (RSI, MACD, Bollinger Bands); multi-horizon (1/5/10-day) with Streamlit dashboard | TensorFlow · LSTM · Streamlit |
-| 📈 Data Analytics & BI | [NovaDash](https://github.com/farheenfathimaa/NovaDash) | End-to-end retail sales analytics across 3 years of data; 5 dashboards covering KPIs, regional performance, and discount impact | Excel · Tableau · Power BI · DAX |
-| 🌐 Full Stack | [job-application-tracker](https://github.com/farheenfathimaa/job-application-tracker) | High-performance job tracker with full CRUD, instant search, >80% unit test coverage, Swagger docs, one-command Docker setup | Spring Boot 3 · React · PostgreSQL · Docker |
+📁 **[View all 37 projects →](https://github.com/farheenfathimaa/project-portfolio)**
 
 ---
 
-## 🧰 Skills
+## 🧰 Core Skills
 
-| Area | Tools & Frameworks |
+| Area | Tools |
 | --- | --- |
-| LLM & GenAI | LangChain · OpenAI API · Anthropic Claude API · Groq · Gemini · FAISS · RAG · Prompt Engineering · HuggingFace Transformers · BERT |
-| Machine Learning | PyTorch · TensorFlow · Scikit-Learn · XGBoost · CNNs · LSTM · RNN · Transfer Learning |
-| Production & MLOps | Docker · FastAPI · Kubernetes · ELK Stack · CI/CD (GitHub Actions) · Spring Boot · REST APIs · MLflow |
-| Data & Analytics | Python · SQL · Pandas · NumPy · OpenCV · Excel · Tableau · Power BI · DAX · Streamlit · Plotly |
-| Languages & Tools | Java · JavaScript · React · Git · Linux · Librosa · OpenAI Whisper |
-| Currently Learning | LangGraph · Azure ML · AWS · GCP · Apache Spark · Kafka |
+| Languages | Python, SQL |
+| LLM & RAG | LangChain, LangGraph, LiteLLM, FAISS, pgvector, RAGAS |
+| ML | Scikit-Learn, XGBoost, PyTorch, TensorFlow, Sentence Transformers |
+| Backend & Data | FastAPI, PostgreSQL, Redis, PySpark, Airflow |
+| Cloud & MLOps | Docker, GitHub Actions, AWS Bedrock, Vertex AI, Terraform |
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=farheenfathimaa&label=Profile%20views&color=0e75b6&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=farheenfathimaa&label=Profile%20views&color=3A1B39&style=flat" />
 </p>
