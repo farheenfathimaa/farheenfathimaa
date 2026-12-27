@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://farheenfathimaa.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-8A4F7D?style=for-the-badge" alt="Portfolio"/></a>
+  <a href="https://farheenfathimaa.github.io"><img src="./portfolio-badge.svg" height="28" alt="Portfolio"/></a>
   <a href="https://linkedin.com/in/farheenfathimaa"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:farheennfathima@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
   <a href="https://huggingface.co/farheenfathimaa"><img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="HuggingFace"/></a>
